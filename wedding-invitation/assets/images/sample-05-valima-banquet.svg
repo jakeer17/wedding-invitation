@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E8E4"/>
+      <stop offset="55%" stop-color="#FBF3F0"/>
+      <stop offset="100%" stop-color="#EBD1C9"/>
+    </linearGradient>
+    <linearGradient id="gold5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B98E45"/>
+      <stop offset="50%" stop-color="#F1D590"/>
+      <stop offset="100%" stop-color="#B98E45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg5)"/>
+  <!-- Banquet arches in perspective -->
+  <path d="M90,520 L90,210 Q90,90 400,65 Q710,90 710,210 L710,520" fill="none" stroke="url(#gold5)" stroke-width="3" opacity="0.7"/>
+  <path d="M170,520 L170,235 Q170,135 400,115 Q630,135 630,235 L630,520" fill="#FFFDFB" fill-opacity="0.55" stroke="#B87968" stroke-width="1.5" opacity="0.8"/>
+
+  <!-- Banquet table -->
+  <ellipse cx="400" cy="470" rx="260" ry="52" fill="#FFFDFB" stroke="url(#gold5)" stroke-width="3"/>
+  <ellipse cx="400" cy="462" rx="240" ry="42" fill="#FDF5F2"/>
+
+  <!-- Centerpiece candelabra & blush roses -->
+  <rect x="394" y="295" width="12" height="145" rx="4" fill="url(#gold5)"/>
+  <ellipse cx="400" cy="442" rx="34" ry="8" fill="url(#gold5)"/>
+  <path d="M340,340 Q400,375 460,340" fill="none" stroke="url(#gold5)" stroke-width="4"/>
+  <!-- Candles & glows -->
+  <rect x="334" y="302" width="10" height="38" fill="#FFFDF9"/><circle cx="339" cy="292" r="14" fill="#FFE8A3" opacity="0.55"/><circle cx="339" cy="292" r="5" fill="#FFF3C4"/>
+  <rect x="395" y="262" width="10" height="40" fill="#FFFDF9"/><circle cx="400" cy="252" r="16" fill="#FFE8A3" opacity="0.65"/><circle cx="400" cy="252" r="6" fill="#FFF5CE"/>
+  <rect x="456" y="302" width="10" height="38" fill="#FFFDF9"/><circle cx="461" cy="292" r="14" fill="#FFE8A3" opacity="0.55"/><circle cx="461" cy="292" r="5" fill="#FFF3C4"/>
+
+  <!-- Floral table runner -->
+  <circle cx="335" cy="450" r="18" fill="#E3A497"/><circle cx="368" cy="456" r="22" fill="#F0C6BD"/><circle cx="432" cy="456" r="22" fill="#F0C6BD"/><circle cx="465" cy="450" r="18" fill="#E3A497"/>
+  <!-- Gold place settings -->
+  <ellipse cx="255" cy="465" rx="34" ry="11" fill="none" stroke="#C5A15B" stroke-width="2.5"/>
+  <ellipse cx="545" cy="465" rx="34" ry="11" fill="none" stroke="#C5A15B" stroke-width="2.5"/>
+</svg>

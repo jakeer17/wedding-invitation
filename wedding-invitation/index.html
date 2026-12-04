@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khaza Mohiddin M &amp; S. Muskan — Reception Invitation</title>
+  <meta
+    name="description"
+    content="Wedding Reception invitation for Khaza Mohiddin M and S. Muskan — Tuesday, 22nd December 2026 at 1:30 PM, Golden Palace Function Hall, Ballari."
+  />
+
+  <!-- Google Fonts: Elegant Serif, Romantic Script, Clean Sans, Arabic Calligraphy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F8EDEA' stroke='%23C5A15B' stroke-width='4'/%3E%3Cpath d='M32 48 C18 38 14 28 20 20 C25 14 32 19 32 25 C32 19 39 14 44 20 C50 28 46 38 32 48 Z' fill='%23B87968'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="invitation-locked">
+  <!-- Ambient Background Music (No Autoplay — User Triggered Only) -->
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="assets/music/wedding-ambiance.wav" type="audio/wav" />
+  </audio>
+
+  <!-- Floating Controls: Music Toggle & Quick Section Navigation -->
+  <div class="floating-controls" aria-label="Invitation controls">
+    <button
+      id="musicToggle"
+      class="float-btn"
+      type="button"
+      aria-label="Play background music"
+      aria-pressed="false"
+      title="Play / Pause Wedding Ambiance"
+    >
+      <span class="float-icon" id="musicIcon" aria-hidden="true">♪</span>
+      <span class="float-label" id="musicLabel">Music Off</span>
+    </button>
+
+    <button
+      id="navToggle"
+      class="float-btn nav-trigger"
+      type="button"
+      aria-expanded="false"
+      aria-controls="quickNavDrawer"
+      aria-label="Open section menu"
+      hidden
+    >
+      <span class="float-icon" aria-hidden="true">☰</span>
+      <span class="float-label">Sections</span>
+    </button>
+  </div>
+
+  <!-- Quick Jump Drawer -->
+  <nav id="quickNavDrawer" class="quick-nav-drawer" aria-label="Invitation sections" hidden>
+    <a href="#welcome" class="quick-nav-link">Welcome</a>
+    <a href="#scratch-section" class="quick-nav-link">Scratch Reveal</a>
+    <a href="#invitation-card" class="quick-nav-link">Invitation Card</a>
+    <a href="#forever-begins" class="quick-nav-link">Our Forever Begins</a>
+    <a href="#countdown" class="quick-nav-link">Countdown</a>
+    <a href="#program" class="quick-nav-link">Reception Program</a>
+    <a href="#venues" class="quick-nav-link">Reception Venue</a>
+    <a href="#family" class="quick-nav-link">Our Beloved Family</a>
+    <a href="#rsvp" class="quick-nav-link">RSVP</a>
+  </nav>
+
+  <!-- =========================================================
+       SECTION 1: CINEMATIC WELCOME / TAP-TO-REVEAL SCREEN
+       (Royal Palace Background — Couple Photo is on Remaining Slides)
+       ========================================================= -->
+  <header id="welcome" class="hero-section">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-shimmer" aria-hidden="true">
+      <span class="sparkle s1"></span>
+      <span class="sparkle s2"></span>
+      <span class="sparkle s3"></span>
+      <span class="sparkle s4"></span>
+      <span class="sparkle s5"></span>
+      <span class="sparkle s6"></span>
+    </div>
+
+    <div class="hero-arch-frame">
+      <div class="hero-content">
+        <p class="hero-bismillah" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+        <p class="hero-blessing">Together with the blessings of Allah</p>
+
+        <div class="hero-names">
+          <h1 class="couple-script">
+            <span class="name-line">Khaza Mohiddin M</span>
+            <span class="name-amp">&amp;</span>
+            <span class="name-line">S. Muskan</span>
+          </h1>
+        </div>
+
+        <p class="hero-subtitle">You're Invited to Our Wedding Reception</p>
+        <p class="hero-date-pill">Reception &bull; 22 December 2026 &bull; Ballari</p>
+
+        <div class="tap-reveal-wrapper">
+          <button id="openInvitationBtn" class="btn-gold-hero tap-reveal-btn" type="button">
+            <span class="tap-seal-icon" aria-hidden="true">✦</span>
+            <span>TAP TO REVEAL INVITATION</span>
+            <span class="btn-arrow" aria-hidden="true">↓</span>
+          </button>
+          <p class="tap-hint">Tap to open the luxury Reception invitation</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Remaining Slides: Hidden until "TAP TO REVEAL INVITATION" is tapped -->
+  <main id="invitationMain" class="invitation-main" hidden>
+    <!-- Fixed Couple Background Layer for All Remaining Slides -->
+    <div class="couple-bg-layer" aria-hidden="true"></div>
+    <div class="couple-bg-veil" aria-hidden="true"></div>
+    <div class="luxury-petals" aria-hidden="true">
+      <span class="petal p1">✦</span>
+      <span class="petal p2">❀</span>
+      <span class="petal p3">✦</span>
+      <span class="petal p4">❀</span>
+      <span class="petal p5">✦</span>
+      <span class="petal p6">❀</span>
+    </div>
+
+    <!-- =========================================================
+         SECTION 2: SCRATCH TO REVEAL
+         ========================================================= -->
+    <section id="scratch-section" class="section-blush scratch-section" aria-labelledby="scratchHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">A Special Reveal</span>
+          <h2 id="scratchHeading" class="section-title">Scratch to Reveal</h2>
+          <p class="section-subtitle">
+            Gently scratch or swipe across the rose-gold heart below to uncover our Reception announcement.
+          </p>
+        </div>
+
+        <div class="scratch-stage reveal">
+          <div class="scratch-card-wrapper" id="scratchWrapper">
+            <!-- Revealed Layer Underneath Canvas -->
+            <div class="scratch-revealed-content" aria-live="polite">
+              <div class="revealed-heart-badge" aria-hidden="true">♥</div>
+              <p class="revealed-bismillah">Bismillah-ir-Rahman-ir-Rahim</p>
+              <p class="revealed-names">Khaza Mohiddin M &amp; S. Muskan</p>
+              <p class="revealed-date">Reception &bull; Tuesday, 22 December 2026</p>
+              <p class="revealed-note">Alhamdulillah! We joyfully invite you to join us at Golden Palace Function Hall.</p>
+            </div>
+
+            <!-- Interactive HTML5 Canvas Foil Layer -->
+            <canvas
+              id="scratchCanvas"
+              class="scratch-canvas"
+              width="360"
+              height="340"
+              aria-label="Interactive rose-gold scratch heart. Drag or swipe to reveal the Reception invitation."
+            ></canvas>
+          </div>
+
+          <div class="scratch-status-row">
+            <div class="scratch-progress-track" aria-hidden="true">
+              <div id="scratchProgressBar" class="scratch-progress-fill"></div>
+            </div>
+            <p id="scratchStatusText" class="scratch-status-text">Scratch the heart to reveal (0%)</p>
+          </div>
+
+          <div class="scratch-actions">
+            <button id="continueAfterScratchBtn" class="btn-primary hidden-until-revealed" type="button">
+              Continue to Invitation Card ↓
+            </button>
+            <button id="skipScratchBtn" class="btn-ghost" type="button">
+              Reveal Instantly
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: MAIN RECEPTION INVITATION CARD (LUXURY ANIMATED)
+         ========================================================= -->
+    <section id="invitation-card" class="section-cream" aria-labelledby="cardHeading">
+      <div class="container">
+        <article class="luxury-card luxury-card-animated reveal">
+          <div class="card-shimmer-sweep" aria-hidden="true"></div>
+          <div class="card-glow-border" aria-hidden="true"></div>
+
+          <!-- Ornamental Floral SVG Corners -->
+          <svg class="card-corner top-left" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M10,110 L10,18 Q10,10 18,10 L110,10" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M22,95 L22,26 Q22,22 26,22 L95,22" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7" />
+            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.85" />
+            <path d="M32,18 Q48,32 32,44 Q18,32 32,18 Z" fill="currentColor" opacity="0.45" />
+            <path d="M18,32 Q32,48 44,32 Q32,18 18,32 Z" fill="currentColor" opacity="0.45" />
+          </svg>
+          <svg class="card-corner top-right" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M10,110 L10,18 Q10,10 18,10 L110,10" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M22,95 L22,26 Q22,22 26,22 L95,22" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7" />
+            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.85" />
+            <path d="M32,18 Q48,32 32,44 Q18,32 32,18 Z" fill="currentColor" opacity="0.45" />
+            <path d="M18,32 Q32,48 44,32 Q32,18 18,32 Z" fill="currentColor" opacity="0.45" />
+          </svg>
+          <svg class="card-corner bottom-left" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M10,110 L10,18 Q10,10 18,10 L110,10" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M22,95 L22,26 Q22,22 26,22 L95,22" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7" />
+            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.85" />
+            <path d="M32,18 Q48,32 32,44 Q18,32 32,18 Z" fill="currentColor" opacity="0.45" />
+            <path d="M18,32 Q32,48 44,32 Q32,18 18,32 Z" fill="currentColor" opacity="0.45" />
+          </svg>
+          <svg class="card-corner bottom-right" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M10,110 L10,18 Q10,10 18,10 L110,10" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M22,95 L22,26 Q22,22 26,22 L95,22" fill="none" stroke="currentColor" stroke-width="1" opacity="0.7" />
+            <circle cx="24" cy="24" r="6" fill="currentColor" opacity="0.85" />
+            <path d="M32,18 Q48,32 32,44 Q18,32 32,18 Z" fill="currentColor" opacity="0.45" />
+            <path d="M18,32 Q32,48 44,32 Q32,18 18,32 Z" fill="currentColor" opacity="0.45" />
+          </svg>
+
+          <div class="card-inner">
+            <p class="arabic-bismillah card-stagger s-delay-1" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+            <p class="bismillah-english card-stagger s-delay-1">In the name of Allah, the most Beneficent, the most Merciful</p>
+
+            <blockquote class="urdu-couplet card-stagger s-delay-2">
+              Allah ka Karam Hai inayat Rasool ki Shadi hamare Gharme hai barkat Rasool ki unmeed hai ke aap bhi tashreef layenge dawat qabool karna hai sunnat Rasool ki.
+            </blockquote>
+
+            <div class="gold-divider card-stagger s-delay-2" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-ornament ornament-spin">✦</span>
+              <span class="divider-line"></span>
+            </div>
+
+            <h2 id="cardHeading" class="card-heading card-stagger s-delay-3">Reception Invitation</h2>
+
+            <p class="card-solicitation card-stagger s-delay-3">
+              With the blessings of <strong>Mrs. &amp; Mr. Hassain Sab</strong>, we solicit your gracious presence and blessings of your family and friends on the auspicious occasion of the Reception of our only son.
+            </p>
+
+            <div class="card-couple-showcase card-stagger s-delay-4">
+              <p class="card-groom">Khaza Mohiddin M</p>
+              <p class="card-weds">weds</p>
+              <p class="card-bride">S. Muskan</p>
+              <p class="card-bride-parent">(Only D/O Mrs. &amp; Mr Janab S. Khadar Bash)</p>
+            </div>
+
+            <div class="card-reception-highlight card-stagger s-delay-5">
+              <p class="reception-badge">Reception</p>
+              <p class="reception-datetime">Tuesday, 22nd December 2026 &bull; 1:30 PM</p>
+              <p class="reception-venue-line">Golden Palace Function Hall, Near Muslim Sunni Eidgah, Ballari</p>
+            </div>
+
+            <div class="gold-divider card-stagger s-delay-5" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-ornament">❦</span>
+              <span class="divider-line"></span>
+            </div>
+
+            <p class="card-welcome-child card-stagger s-delay-6">
+              “Hearty Welcome my Mama's Marriage” — <strong>Amayra Fatima</strong>
+            </p>
+            <p class="card-compliments card-stagger s-delay-6">With best compliments from: Relatives &amp; Friends.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: OUR FOREVER BEGINS
+         ========================================================= -->
+    <section id="forever-begins" class="section-blush forever-section" aria-labelledby="foreverHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Two Hearts, One Blessed Journey</span>
+          <h2 id="foreverHeading" class="section-title">Our Forever Begins</h2>
+        </div>
+
+        <div class="forever-heart-stage reveal">
+          <svg class="forever-floral-ring" viewBox="0 0 420 400" aria-hidden="true">
+            <defs>
+              <linearGradient id="foreverGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#E8C984" />
+                <stop offset="50%" stop-color="#C5A15B" />
+                <stop offset="100%" stop-color="#B87968" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M210,362 C95,286 34,205 34,126 C34,68 82,28 136,28 C172,28 198,48 210,74 C222,48 248,28 284,28 C338,28 386,68 386,126 C386,205 325,286 210,362 Z"
+              fill="#FFFDFB"
+              fill-opacity="0.92"
+              stroke="url(#foreverGold)"
+              stroke-width="3"
+            />
+            <path
+              d="M210,346 C106,275 50,200 50,128 C50,78 90,44 138,44 C170,44 196,64 210,90 C224,64 250,44 282,44 C330,44 370,78 370,128 C370,200 314,275 210,346 Z"
+              fill="none"
+              stroke="#B87968"
+              stroke-width="1.2"
+              stroke-dasharray="5 5"
+              opacity="0.65"
+            />
+            <circle cx="84" cy="60" r="10" fill="#E6AAA0" opacity="0.8" />
+            <circle cx="64" cy="76" r="7" fill="#C5A15B" opacity="0.65" />
+            <circle cx="336" cy="60" r="10" fill="#E6AAA0" opacity="0.8" />
+            <circle cx="356" cy="76" r="7" fill="#C5A15B" opacity="0.65" />
+            <circle cx="210" cy="364" r="7" fill="#C5A15B" opacity="0.8" />
+          </svg>
+
+          <div class="forever-heart-content">
+            <p class="forever-name">Khaza Mohiddin M</p>
+            <p class="forever-amp">&amp;</p>
+            <p class="forever-name">S. Muskan</p>
+            <span class="forever-divider" aria-hidden="true"></span>
+            <p class="forever-date">22 December 2026</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: COUNTDOWN TO RECEPTION
+         ========================================================= -->
+    <section id="countdown" class="section-cream" aria-labelledby="countdownHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Until the Reception Ceremony</span>
+          <h2 id="countdownHeading" class="section-title">Counting Down to Forever</h2>
+          <p class="section-subtitle">Tuesday, 22 December 2026 at 1:30 PM &bull; Golden Palace Function Hall, Ballari</p>
+        </div>
+
+        <div id="countdownGrid" class="countdown-grid reveal" aria-live="polite">
+          <div class="countdown-box">
+            <span id="cdDays" class="countdown-num">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cdHours" class="countdown-num">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cdMinutes" class="countdown-num">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cdSeconds" class="countdown-num">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <p id="countdownCompleteMsg" class="countdown-complete" hidden>
+          Alhamdulillah! The special day has arrived.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: RECEPTION PROGRAM
+         ========================================================= -->
+    <section id="program" class="section-blush" aria-labelledby="programHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Celebration Schedule</span>
+          <h2 id="programHeading" class="section-title">Reception Program</h2>
+          <p class="section-subtitle">Join us with your duas and gracious presence for our Reception celebration.</p>
+        </div>
+
+        <div class="timeline timeline-single">
+          <!-- Reception Event Only -->
+          <article class="timeline-item timeline-item-featured reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span>❦</span>
+            </div>
+            <div class="timeline-card">
+              <span class="event-date-badge">Tuesday, 22nd December 2026</span>
+              <h3 class="event-title">RECEPTION</h3>
+              <p class="event-meta">
+                <span class="meta-icon" aria-hidden="true">🕒</span>
+                <span>Time: 1:30 PM</span>
+              </p>
+              <div class="event-venue-box">
+                <p class="event-venue-name">Golden Palace Function Hall</p>
+                <p class="event-venue-address">Near Muslim Sunni Eidgah, Ballari</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: RECEPTION VENUE AND LOCATION
+         ========================================================= -->
+    <section id="venues" class="section-cream" aria-labelledby="venuesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Directions &amp; Location</span>
+          <h2 id="venuesHeading" class="section-title">Reception Venue</h2>
+          <p class="section-subtitle">Tap “Get Directions” to open Google Maps for the Reception venue in Ballari.</p>
+        </div>
+
+        <div class="venues-grid venues-grid-single">
+          <!-- Reception Venue Only -->
+          <article class="venue-card reveal">
+            <div class="venue-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21s7-5.7 7-11.2A7 7 0 0 0 5 9.8C5 15.3 12 21 12 21Z" />
+                <circle cx="12" cy="9.8" r="2.4" />
+              </svg>
+            </div>
+            <span class="venue-tag">Reception Ceremony &bull; 22 Dec 2026 &bull; 1:30 PM</span>
+            <h3 class="venue-name">Golden Palace Function Hall</h3>
+            <p class="venue-address">Near Muslim Sunni Eidgah, Ballari</p>
+            <a
+              class="btn-primary venue-btn"
+              href="https://www.google.com/maps/search/?api=1&query=Golden+Palace+Function+Hall+Near+Muslim+Sunni+Eidgah+Ballari"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Directions ↗
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: OUR BELOVED FAMILIES (GROOM'S FAMILY ONLY)
+         ========================================================= -->
+    <section id="family" class="section-blush" aria-labelledby="familyHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">With the blessings of</span>
+          <h2 id="familyHeading" class="section-title">Our Beloved Families</h2>
+        </div>
+
+        <div class="family-grid family-grid-single">
+          <!-- Groom's Family (Updated to Mrs. & Mr. Hassain Sab) -->
+          <article class="family-card reveal">
+            <span class="family-role">Groom's Family</span>
+            <h3 class="family-names">Mrs. &amp; Mr. Hassain Sab</h3>
+            <p class="family-person">Parents of <strong>Khaza Mohiddin M</strong></p>
+            <div class="family-divider" aria-hidden="true"></div>
+            <p class="family-address-label">Residence</p>
+            <p class="family-address">7th Ward, K.B.N-Manzil, R.K.Colony, Opp Bidi Majid Street, Ballari</p>
+            <p class="family-address-label">Contact</p>
+            <p class="family-contacts">
+              <a href="tel:9945133567">9945133567</a>
+              <span aria-hidden="true">&bull;</span>
+              <a href="tel:9686962992">9686962992</a>
+            </p>
+          </article>
+        </div>
+
+        <div class="family-footer-note reveal">
+          <p class="mama-welcome">“Hearty Welcome my Mama's Marriage” — <strong>Amayra Fatima</strong></p>
+          <p class="compliments-line">With best compliments from: Relatives &amp; Friends.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 9: RSVP SECTION (LOCALSTORAGE ONLY)
+         ========================================================= -->
+    <section id="rsvp" class="section-cream" aria-labelledby="rsvpHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Kindly Respond</span>
+          <h2 id="rsvpHeading" class="section-title">RSVP</h2>
+          <p class="section-subtitle">We would be delighted to celebrate this special occasion with you.</p>
+        </div>
+
+        <div class="rsvp-card reveal">
+          <form id="rsvpForm" novalidate>
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="guestName">Guest Name <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="guestName"
+                  name="guestName"
+                  placeholder="Enter your full name"
+                  required
+                />
+                <span class="field-error" id="guestNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="guestPhone">Phone Number <span class="required">*</span></label>
+                <input
+                  type="tel"
+                  id="guestPhone"
+                  name="guestPhone"
+                  placeholder="e.g. 9876543210"
+                  required
+                />
+                <span class="field-error" id="guestPhoneError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="form-group">
+                <span class="group-label">Will you attend? <span class="required">*</span></span>
+                <div class="radio-pill-group">
+                  <label class="radio-pill">
+                    <input type="radio" name="attending" value="Yes" checked />
+                    <span>Yes, InshaAllah</span>
+                  </label>
+                  <label class="radio-pill">
+                    <input type="radio" name="attending" value="No" />
+                    <span>Unable to Attend</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="guestCount">Number of Guests <span class="required">*</span></label>
+                <input
+                  type="number"
+                  id="guestCount"
+                  name="guestCount"
+                  min="1"
+                  max="20"
+                  value="1"
+                  required
+                />
+                <span class="field-error" id="guestCountError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="guestMessage">Optional Message / Dua</label>
+              <textarea
+                id="guestMessage"
+                name="guestMessage"
+                rows="3"
+                placeholder="Write your blessings or wishes for Khaza Mohiddin M & S. Muskan..."
+              ></textarea>
+            </div>
+
+            <p class="rsvp-privacy-note">
+              Note: This static invitation saves your RSVP note locally in this browser's storage (<code>localStorage</code>) for your personal reference and does not send data to an online server. To confirm directly with the family, please call <a href="tel:9945133567">9945133567</a> or <a href="tel:9686962992">9686962992</a>.
+            </p>
+
+            <button type="submit" class="btn-primary btn-submit">Save RSVP Response</button>
+          </form>
+
+          <div id="rsvpSuccessBox" class="rsvp-success-box" hidden role="status" aria-live="polite">
+            <p class="success-title">JazakAllah Khair!</p>
+            <p id="rsvpSuccessText"></p>
+          </div>
+
+          <div id="savedRsvpsWrapper" class="saved-rsvps" hidden>
+            <div class="saved-rsvps-header">
+              <h3>Saved in This Browser</h3>
+              <button id="clearRsvpsBtn" class="btn-link-clear" type="button">Clear Saved Entries</button>
+            </div>
+            <ul id="savedRsvpsList" class="saved-rsvps-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 10: FINAL THANK-YOU SECTION
+         ========================================================= -->
+    <footer id="thank-you" class="thank-you-section">
+      <div class="container">
+        <div class="thank-you-card reveal">
+          <div class="floating-heart-icon" aria-hidden="true">♥</div>
+          <h2 class="thank-you-heading">We can't wait to celebrate with you!</h2>
+          <p class="thank-you-blessing">With love and blessings</p>
+          <p class="thank-you-names">Khaza Mohiddin M &amp; S. Muskan</p>
+          <p class="thank-you-dua">JazakAllah Khair</p>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-ornament">✦</span>
+            <span class="divider-line"></span>
+          </div>
+
+          <p class="thank-you-compliments">With best compliments from Relatives &amp; Friends</p>
+          <p class="thank-you-child">“Hearty Welcome my Mama's Marriage” — Amayra Fatima</p>
+
+          <button id="backToTopBtn" class="btn-ghost back-to-top-btn" type="button">
+            ↑ Back to Welcome
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

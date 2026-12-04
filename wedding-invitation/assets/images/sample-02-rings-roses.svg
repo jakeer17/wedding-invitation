@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF0EC"/>
+      <stop offset="100%" stop-color="#EAD2CB"/>
+    </linearGradient>
+    <linearGradient id="ringGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE7AF"/>
+      <stop offset="45%" stop-color="#D2A760"/>
+      <stop offset="100%" stop-color="#9B7230"/>
+    </linearGradient>
+    <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0C7B9"/>
+      <stop offset="50%" stop-color="#B87968"/>
+      <stop offset="100%" stop-color="#875144"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <!-- Silk drape curves -->
+  <path d="M0,180 Q240,260 520,140 T800,210 L800,600 L0,600 Z" fill="#F5E3DE" opacity="0.8"/>
+  <path d="M0,340 Q300,270 580,380 T800,320 L800,600 L0,600 Z" fill="#FFF7F5" opacity="0.7"/>
+
+  <!-- Filigree tray -->
+  <ellipse cx="400" cy="315" rx="220" ry="155" fill="#FFFDFB" stroke="url(#ringGold)" stroke-width="5"/>
+  <ellipse cx="400" cy="315" rx="202" ry="138" fill="none" stroke="#C5A15B" stroke-width="1.5" stroke-dasharray="5 6"/>
+
+  <!-- Blush rose blooms around tray -->
+  <g>
+    <circle cx="220" cy="230" r="38" fill="#E8B0A4"/><circle cx="220" cy="230" r="24" fill="#D18879"/><circle cx="220" cy="230" r="11" fill="#A95F52"/>
+    <circle cx="575" cy="390" r="42" fill="#EBB8AC"/><circle cx="575" cy="390" r="27" fill="#D58F80"/><circle cx="575" cy="390" r="13" fill="#B16557"/>
+    <circle cx="250" cy="415" r="28" fill="#F2CAC1"/><circle cx="250" cy="415" r="16" fill="#D8988A"/>
+    <circle cx="555" cy="215" r="30" fill="#F2CAC1"/><circle cx="555" cy="215" r="17" fill="#D8988A"/>
+  </g>
+
+  <!-- Intertwined Wedding Bands -->
+  <g transform="translate(400, 310)">
+    <circle cx="-38" cy="0" r="56" fill="none" stroke="url(#ringGold)" stroke-width="14"/>
+    <circle cx="-38" cy="0" r="56" fill="none" stroke="#FFF4D6" stroke-width="2" opacity="0.7"/>
+    <circle cx="38" cy="8" r="56" fill="none" stroke="url(#roseGold)" stroke-width="14"/>
+    <circle cx="38" cy="8" r="56" fill="none" stroke="#FFE9E2" stroke-width="2" opacity="0.65"/>
+    <!-- Diamond glint -->
+    <polygon points="38,-56 44,-44 56,-38 44,-32 38,-20 32,-32 20,-38 32,-44" fill="#FFFFFF" opacity="0.95"/>
+  </g>
+</svg>

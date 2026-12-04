@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#381E21"/>
+      <stop offset="55%" stop-color="#603634"/>
+      <stop offset="100%" stop-color="#281416"/>
+    </linearGradient>
+    <radialGradient id="fGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2C2" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#DFB15E" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#603634" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg3)"/>
+  <!-- Crescent & Stars -->
+  <path d="M620,95 A42,42 0 1,0 656,155 A33,33 0 1,1 620,95 Z" fill="#F7DFA4" opacity="0.88"/>
+  <g fill="#FBEAC2" opacity="0.7">
+    <circle cx="150" cy="100" r="2"/><circle cx="260" cy="145" r="1.5"/><circle cx="490" cy="85" r="2.2"/><circle cx="710" cy="190" r="1.6"/>
+  </g>
+  <!-- Three Ornate Hanging Lanterns -->
+  <g>
+    <line x1="220" y1="0" x2="220" y2="210" stroke="#C5A15B" stroke-width="2"/>
+    <circle cx="220" cy="275" r="110" fill="url(#fGlow)"/>
+    <path d="M185,235 L220,195 L255,235 L245,320 L220,350 L195,320 Z" fill="#FCE5A2" stroke="#C5A15B" stroke-width="3"/>
+    <path d="M202,240 L220,215 L238,240 L232,308 L220,330 L208,308 Z" fill="#FFF7DC"/>
+
+    <line x1="400" y1="0" x2="400" y2="140" stroke="#C5A15B" stroke-width="2.5"/>
+    <circle cx="400" cy="225" r="135" fill="url(#fGlow)"/>
+    <path d="M355,175 L400,125 L445,175 L432,285 L400,322 L368,285 Z" fill="#FCE5A2" stroke="#C5A15B" stroke-width="3.5"/>
+    <path d="M376,182 L400,152 L424,182 L416,270 L400,298 L384,270 Z" fill="#FFF9E6"/>
+
+    <line x1="580" y1="0" x2="580" y2="235" stroke="#C5A15B" stroke-width="2"/>
+    <circle cx="580" cy="295" r="105" fill="url(#fGlow)"/>
+    <path d="M548,258 L580,222 L612,258 L602,336 L580,362 L558,336 Z" fill="#FCE5A2" stroke="#C5A15B" stroke-width="3"/>
+    <path d="M563,262 L580,240 L597,262 L591,324 L580,344 L569,324 Z" fill="#FFF7DC"/>
+  </g>
+  <!-- Rose petal foreground silhouettes -->
+  <ellipse cx="400" cy="545" rx="290" ry="38" fill="#4E2929" opacity="0.75"/>
+  <circle cx="290" cy="530" r="16" fill="#C97B6C" opacity="0.8"/><circle cx="465" cy="540" r="20" fill="#B87968" opacity="0.8"/><circle cx="520" cy="522" r="14" fill="#DC9889" opacity="0.75"/>
+</svg>

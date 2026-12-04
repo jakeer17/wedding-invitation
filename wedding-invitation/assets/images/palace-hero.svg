@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A0E12"/>
+      <stop offset="38%" stop-color="#351B20"/>
+      <stop offset="72%" stop-color="#582E2D"/>
+      <stop offset="100%" stop-color="#2B1617"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="76%" cy="22%" r="28%">
+      <stop offset="0%" stop-color="#FFE6AE" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#C5A15B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#351B20" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="56%" r="42%">
+      <stop offset="0%" stop-color="#F5C77E" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#B87968" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1A0E12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="palaceStone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A2B29"/>
+      <stop offset="50%" stop-color="#2E1918"/>
+      <stop offset="100%" stop-color="#180C0D"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8DF9C"/>
+      <stop offset="50%" stop-color="#C5A15B"/>
+      <stop offset="100%" stop-color="#8A682E"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF4CC" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#E5B966" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C5A15B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A1618"/>
+      <stop offset="50%" stop-color="#452524"/>
+      <stop offset="100%" stop-color="#170B0C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Night sky & atmospheric glows -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#moonGlow)"/>
+  <rect width="1600" height="900" fill="url(#centerGlow)"/>
+
+  <!-- Subtle stars -->
+  <g fill="#FBEAC2" opacity="0.65">
+    <circle cx="180" cy="110" r="1.5"/><circle cx="290" cy="70" r="1.2"/><circle cx="430" cy="140" r="1.8"/>
+    <circle cx="560" cy="90" r="1.1"/><circle cx="680" cy="60" r="1.6"/><circle cx="940" cy="85" r="1.4"/>
+    <circle cx="1090" cy="120" r="1.8"/><circle cx="1360" cy="95" r="1.5"/><circle cx="1460" cy="160" r="1.2"/>
+    <circle cx="125" cy="230" r="1.1"/><circle cx="1410" cy="240" r="1.4"/>
+  </g>
+
+  <!-- Crescent moon -->
+  <g transform="translate(1215, 165)">
+    <path d="M0,-38 A38,38 0 1,0 32,22 A30,30 0 1,1 0,-38 Z" fill="#F6DDA2" opacity="0.9"/>
+  </g>
+
+  <!-- Distant palace domes silhouette -->
+  <g fill="#261315" opacity="0.72">
+    <path d="M120,560 L120,390 Q200,320 280,390 L280,560 Z"/>
+    <path d="M170,340 Q200,260 230,340 Z"/>
+    <rect x="198" y="255" width="4" height="32" fill="#C5A15B" opacity="0.6"/>
+    <path d="M1320,560 L1320,390 Q1400,320 1480,390 L1480,560 Z"/>
+    <path d="M1370,340 Q1400,260 1430,340 Z"/>
+    <rect x="1398" y="255" width="4" height="32" fill="#C5A15B" opacity="0.6"/>
+  </g>
+
+  <!-- Main royal palace pavilion & central grand dome -->
+  <g>
+    <!-- Central onion dome -->
+    <path d="M620,360 C620,255 710,205 800,150 C890,205 980,255 980,360 Z" fill="url(#palaceStone)" stroke="url(#goldTrim)" stroke-width="2"/>
+    <line x1="800" y1="150" x2="800" y2="95" stroke="url(#goldTrim)" stroke-width="3.5"/>
+    <circle cx="800" cy="120" r="6" fill="#F8DF9C"/>
+    <circle cx="800" cy="100" r="4" fill="#F8DF9C"/>
+
+    <!-- Side domes -->
+    <path d="M350,415 C350,345 410,315 460,280 C510,315 570,345 570,415 Z" fill="url(#palaceStone)" stroke="url(#goldTrim)" stroke-width="1.5"/>
+    <line x1="460" y1="280" x2="460" y2="245" stroke="url(#goldTrim)" stroke-width="2.5"/>
+    <path d="M1030,415 C1030,345 1090,315 1140,280 C1190,315 1250,345 1250,415 Z" fill="url(#palaceStone)" stroke="url(#goldTrim)" stroke-width="1.5"/>
+    <line x1="1140" y1="280" x2="1140" y2="245" stroke="url(#goldTrim)" stroke-width="2.5"/>
+
+    <!-- Minarets -->
+    <rect x="260" y="290" width="46" height="390" fill="url(#palaceStone)" stroke="#6B443B" stroke-width="1"/>
+    <path d="M254,290 Q283,240 312,290 Z" fill="url(#palaceStone)" stroke="url(#goldTrim)" stroke-width="1.5"/>
+    <rect x="1294" y="290" width="46" height="390" fill="url(#palaceStone)" stroke="#6B443B" stroke-width="1"/>
+    <path d="M1288,290 Q1317,240 1346,290 Z" fill="url(#palaceStone)" stroke="url(#goldTrim)" stroke-width="1.5"/>
+
+    <!-- Palace facade body -->
+    <rect x="306" y="360" width="988" height="320" fill="url(#palaceStone)"/>
+    <line x1="306" y1="360" x2="1294" y2="360" stroke="url(#goldTrim)" stroke-width="2"/>
+    <line x1="306" y1="415" x2="1294" y2="415" stroke="url(#goldTrim)" stroke-width="1.2" opacity="0.65"/>
+
+    <!-- Illuminated inner sanctuary behind arches -->
+    <path d="M645,680 L645,500 Q645,425 800,385 Q955,425 955,500 L955,680 Z" fill="#6F3C30" opacity="0.55"/>
+    <path d="M675,680 L675,515 Q675,455 800,420 Q925,455 925,515 L925,680 Z" fill="#C58B58" opacity="0.22"/>
+
+    <!-- Central Grand Cusped Arch -->
+    <path d="M635,680 L635,495 C635,440 695,410 735,392 C765,378 785,365 800,350 C815,365 835,378 865,392 C905,410 965,440 965,495 L965,680" fill="none" stroke="url(#goldTrim)" stroke-width="3.5"/>
+
+    <!-- Side arches -->
+    <path d="M365,680 L365,530 Q365,465 460,440 Q555,465 555,530 L555,680" fill="#1D0E10" fill-opacity="0.7" stroke="url(#goldTrim)" stroke-width="2"/>
+    <path d="M1045,680 L1045,530 Q1045,465 1140,440 Q1235,465 1235,530 L1235,680" fill="#1D0E10" fill-opacity="0.7" stroke="url(#goldTrim)" stroke-width="2"/>
+  </g>
+
+  <!-- Courtyard terrace and reflection pool -->
+  <rect x="0" y="680" width="1600" height="220" fill="url(#water)"/>
+  <line x1="0" y1="680" x2="1600" y2="680" stroke="url(#goldTrim)" stroke-width="2" opacity="0.55"/>
+
+  <!-- Water reflections -->
+  <g opacity="0.22">
+    <ellipse cx="800" cy="745" rx="180" ry="26" fill="#F8DF9C"/>
+    <ellipse cx="460" cy="760" rx="70" ry="12" fill="#E5B966"/>
+    <ellipse cx="1140" cy="760" rx="70" ry="12" fill="#E5B966"/>
+    <ellipse cx="800" cy="825" rx="240" ry="18" fill="#B87968"/>
+  </g>
+
+  <!-- Hanging golden fanoos lanterns -->
+  <g>
+    <!-- Left lantern -->
+    <line x1="210" y1="0" x2="210" y2="195" stroke="#C5A15B" stroke-width="1.5"/>
+    <circle cx="210" cy="230" r="85" fill="url(#lanternGlow)"/>
+    <path d="M192,205 L210,185 L228,205 L224,250 L210,268 L196,250 Z" fill="#FFE7A3" stroke="#C5A15B" stroke-width="2"/>
+    <!-- Left-mid lantern -->
+    <line x1="460" y1="0" x2="460" y2="135" stroke="#C5A15B" stroke-width="1.2"/>
+    <circle cx="460" cy="162" r="65" fill="url(#lanternGlow)"/>
+    <path d="M446,143 L460,127 L474,143 L471,178 L460,192 L449,178 Z" fill="#FFE7A3" stroke="#C5A15B" stroke-width="1.6"/>
+    <!-- Right-mid lantern -->
+    <line x1="1140" y1="0" x2="1140" y2="135" stroke="#C5A15B" stroke-width="1.2"/>
+    <circle cx="1140" cy="162" r="65" fill="url(#lanternGlow)"/>
+    <path d="M1126,143 L1140,127 L1154,143 L1151,178 L1140,192 L1129,178 Z" fill="#FFE7A3" stroke="#C5A15B" stroke-width="1.6"/>
+    <!-- Right lantern -->
+    <line x1="1390" y1="0" x2="1390" y2="195" stroke="#C5A15B" stroke-width="1.5"/>
+    <circle cx="1390" cy="230" r="85" fill="url(#lanternGlow)"/>
+    <path d="M1372,205 L1390,185 L1408,205 L1404,250 L1390,268 L1376,250 Z" fill="#FFE7A3" stroke="#C5A15B" stroke-width="2"/>
+  </g>
+
+  <!-- Soft fairy light bokeh -->
+  <g fill="#FBE5A4" opacity="0.45">
+    <circle cx="330" cy="480" r="4"/><circle cx="390" cy="465" r="3"/><circle cx="520" cy="470" r="3.5"/>
+    <circle cx="1075" cy="470" r="3.5"/><circle cx="1210" cy="465" r="3"/><circle cx="1270" cy="485" r="4"/>
+    <circle cx="720" cy="520" r="3"/><circle cx="880" cy="520" r="3"/><circle cx="800" cy="495" r="4.5"/>
+  </g>
+</svg>

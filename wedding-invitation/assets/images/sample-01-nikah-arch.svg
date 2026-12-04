@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF4F1"/>
+      <stop offset="50%" stop-color="#F4DFDA"/>
+      <stop offset="100%" stop-color="#EBD0C8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#F6E2DD" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#E5C0B6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3D998"/>
+      <stop offset="50%" stop-color="#C5A15B"/>
+      <stop offset="100%" stop-color="#9A7634"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <rect width="800" height="600" fill="url(#glow1)"/>
+  <!-- Ornamental frame -->
+  <rect x="28" y="28" width="744" height="544" rx="18" fill="none" stroke="url(#gold1)" stroke-width="2" opacity="0.65"/>
+  <rect x="40" y="40" width="720" height="520" rx="12" fill="none" stroke="#B87968" stroke-width="1" opacity="0.45"/>
+
+  <!-- Islamic Nikah Floral Arch -->
+  <path d="M210,515 L210,275 C210,165 305,120 400,88 C495,120 590,165 590,275 L590,515" fill="#FFFDFC" fill-opacity="0.72" stroke="url(#gold1)" stroke-width="4"/>
+  <path d="M232,515 L232,282 C232,186 318,144 400,115 C482,144 568,186 568,282 L568,515" fill="none" stroke="#B87968" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- Hanging Chandelier -->
+  <line x1="400" y1="115" x2="400" y2="175" stroke="url(#gold1)" stroke-width="2.5"/>
+  <path d="M350,190 Q400,225 450,190 Q400,175 350,190 Z" fill="url(#gold1)" opacity="0.85"/>
+  <circle cx="370" cy="212" r="5" fill="#FFF3CC"/><circle cx="400" cy="222" r="6" fill="#FFF3CC"/><circle cx="430" cy="212" r="5" fill="#FFF3CC"/>
+
+  <!-- Cascading Blush Roses & Greenery -->
+  <g opacity="0.92">
+    <circle cx="240" cy="240" r="24" fill="#E3A598"/><circle cx="240" cy="240" r="14" fill="#C97E70"/>
+    <circle cx="275" cy="195" r="20" fill="#F0C7BE"/><circle cx="275" cy="195" r="11" fill="#D48B7B"/>
+    <circle cx="560" cy="240" r="24" fill="#E3A598"/><circle cx="560" cy="240" r="14" fill="#C97E70"/>
+    <circle cx="525" cy="195" r="20" fill="#F0C7BE"/><circle cx="525" cy="195" r="11" fill="#D48B7B"/>
+    <circle cx="400" cy="100" r="22" fill="#E8B2A6"/><circle cx="368" cy="116" r="16" fill="#F4D3CB"/><circle cx="432" cy="116" r="16" fill="#F4D3CB"/>
+  </g>
+
+  <!-- Soft draped curtains inside arch -->
+  <path d="M235,280 Q290,390 250,515 L235,515 Z" fill="#F7E4E0" opacity="0.85"/>
+  <path d="M565,280 Q510,390 550,515 L565,515 Z" fill="#F7E4E0" opacity="0.85"/>
+
+  <!-- Nikah podium / floral base -->
+  <ellipse cx="400" cy="495" rx="135" ry="22" fill="#E7C2B8" opacity="0.65"/>
+  <rect x="315" y="425" width="170" height="72" rx="10" fill="#FFF9F7" stroke="url(#gold1)" stroke-width="2"/>
+  <path d="M355,460 L445,460" stroke="#C5A15B" stroke-width="1.5"/>
+  <circle cx="400" cy="460" r="10" fill="#B87968" opacity="0.35"/>
+</svg>
